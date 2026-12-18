@@ -1,5 +1,0 @@
-{
-  "servers": {
-    "molclear": { "type": "http", "url": "https://molclear.anthony-tong.com/mcp" }
-  }
-}
