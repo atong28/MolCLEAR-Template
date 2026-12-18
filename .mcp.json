@@ -2,7 +2,7 @@
   "mcpServers": {
     "molclear": {
       "type": "http",
-      "url": "https://molclear.anthony-tong.com/mcp"
+      "url": "https://molclear-eval.anthony-tong.com/mcp"
     }
   }
 }

@@ -13,5 +13,11 @@
         ]
       }
     ]
+  },
+  "permissions": {
+    "deny": [
+      "WebSearch",
+      "WebFetch"
+    ]
   }
 }
